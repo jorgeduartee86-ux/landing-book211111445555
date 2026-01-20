@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter 1: The Hidden Switch | The Somatic Reset</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        somatic: {
+                            dark: '#1B4D3E',   /* Deep Forest Green */
+                            DEFAULT: '#2A6F58',
+                            light: '#E8F3E8',  /* Minty White */
+                        },
+                        sand: {
+                            light: '#F5F5F0',  /* Bone/Chalk */
+                            DEFAULT: '#E5E5DC',
+                        },
+                        gold: {
+                            DEFAULT: '#D4A373', /* Muted Gold */
+                            hover: '#C29263',
+                        }
+                    },
+                    typography: {
+                        DEFAULT: {
+                            css: {
+                                color: '#334155',
+                                fontFamily: 'Outfit, sans-serif',
+                            },
+                        },
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Reading Progress Bar */
+        #progress-bar {
+            width: 0%;
+            height: 4px;
+            background: #D4A373;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 100;
+            transition: width 0.1s;
+        }
+
+        .prose-lg {
+            font-size: 1.125rem;
+            line-height: 1.8;
+        }
+
+        .prose-headings {
+            font-family: 'Playfair Display', serif;
+            color: #1B4D3E;
+        }
+    </style>
+</head>
+
+<body class="bg-sand-light text-slate-800 antialiased selection:bg-somatic-dark selection:text-white">
+
+    <!-- Reading Progress -->
+    <div id="progress-bar"></div>
+
+    <!-- Navigation -->
+    <nav
+        class="fixed w-full z-50 bg-sand-light/95 backdrop-blur-md border-b border-somatic-dark/10 transition-all duration-300">
+        <div class="max-w-4xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="preview.html"
+                class="flex items-center text-somatic-dark font-medium hover:text-gold transition-colors">
+                <i data-lucide="arrow-left" class="w-4 h-4 mr-2"></i>
+                Back to Overview
+            </a>
+            <a href="https://www.amazon.com/dp/B0G4L8YJ8V" target="_blank"
+                class="hidden md:inline-flex items-center px-6 py-2 bg-somatic-dark text-white rounded-full text-sm font-medium hover:bg-somatic-DEFAULT transition-all duration-300 shadow-lg">
+                Buy Full Book
+                <i data-lucide="shopping-cart" class="ml-2 w-4 h-4"></i>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Content -->
+    <main class="pt-32 pb-24 px-6">
+        <article class="max-w-3xl mx-auto bg-white p-8 md:p-16 rounded-3xl shadow-xl border border-slate-100">
+            <header class="text-center mb-12">
+                <span class="text-gold font-bold uppercase tracking-widest text-sm mb-4 block">Free Preview</span>
+                <h1 class="font-serif text-4xl md:text-5xl font-bold text-somatic-dark mb-4">The Hidden Switch</h1>
+                <h2 class="text-xl md:text-2xl text-slate-500 font-light italic">Understanding Your Body’s Survival Mode
+                </h2>
+                <div class="w-16 h-1 bg-gold mx-auto mt-8 rounded-full"></div>
+            </header>
+
+            <div class="prose-lg text-slate-600 space-y-8">
+                <p>
+                    <span class="float-left text-6xl font-serif text-gold mr-4 mt-[-10px]">I</span>magine your body is a
+                    car. You need two pedals to drive safely: the <strong>accelerator</strong> (to move forward) and the
+                    <strong>brake</strong> (to slow down and stop).
+                </p>
+                <p>
+                    For months, maybe years, you have been driving with your foot jammed on the accelerator. You feel
+                    the constant rumble of the engine, the high RPMs, the speed—but you never truly get to stop and
+                    enjoy the view. This is the definition of burnout and chronic anxiety.
+                </p>
+
+                <h3 class="font-serif text-2xl font-bold text-somatic-dark mt-8 mb-4">Two Core Settings</h3>
+                <p>Your nervous system is the driver of that car, and it has two core settings:</p>
+                <ul class="space-y-4 list-none pl-4 border-l-2 border-gold/30">
+                    <li class="pl-4">
+                        <strong class="text-somatic-dark block text-lg mb-1">1. The Accelerator (SNS)</strong>
+                        The Sympathetic Nervous System. This is the gas pedal. It kicks in when your body perceives
+                        danger. It floods your system with cortisol and adrenaline, making your heart pound, your
+                        muscles tense, and your attention narrow. Its job is to ensure Fight, Flight, or Freeze.
+                    </li>
+                    <li class="pl-4">
+                        <strong class="text-somatic-dark block text-lg mb-1">2. The Brake (PNS)</strong>
+                        The Parasympathetic Nervous System. This is the pedal you want to press more often. It’s
+                        responsible for Rest and Digest. It slows your heart rate, relaxes your muscles, and allows your
+                        body to heal, repair, and think clearly.
+                    </li>
+                </ul>
+                <p
+                    class="bg-somatic-light p-6 rounded-xl border border-somatic-dark/10 italic text-somatic-dark font-medium quote">
+                    "The problem for the modern human is not that the accelerator exists—it’s vital for actual
+                    emergencies. The problem is that your brake is failing."
+                </p>
+
+                <h3 class="font-serif text-2xl font-bold text-somatic-dark mt-12 mb-4">The Vagus Nerve: Your Emergency
+                    Brake</h3>
+                <p>
+                    The main component of that brake system is the <strong class="text-gold">Vagus Nerve</strong>
+                    (pronounced VAY-gus).
+                    It is the longest and most complex nerve in your body. Think of it as a superhighway that runs from
+                    the base of your brain, through your neck, past your heart and lungs, and down into your gut. It is
+                    the primary connection between your brain (your thoughts) and your body (your feelings).
+                </p>
+                <p>
+                    When the Vagus Nerve is functioning well—when it is toned and flexible—it acts as a powerful
+                    emergency brake. If you get startled by a loud noise, your accelerator (SNS) kicks in. But
+                    immediately after, a toned Vagus Nerve sends a signal: <em>"Threat over. Stand down."</em> and
+                    brings you back to calm.
+                </p>
+                <p>
+                    When your Vagus Nerve is dysregulated (out of practice and weak) due to prolonged stress, it fails
+                    to send that "stand down" signal effectively. The brain keeps the alarm blaring. That constant alarm
+                    leads to:
+                </p>
+                <ul class="grid md:grid-cols-3 gap-4 not-prose my-8">
+                    <li class="bg-sand-light p-4 rounded-lg text-center">
+                        <i data-lucide="battery-low" class="w-6 h-6 text-gold mx-auto mb-2"></i>
+                        <div class="font-bold text-somatic-dark text-sm">Physical Fatigue</div>
+                        <div class="text-xs text-slate-500">Body tired from being ready to run.</div>
+                    </li>
+                    <li class="bg-sand-light p-4 rounded-lg text-center">
+                        <i data-lucide="cloud-fog" class="w-6 h-6 text-gold mx-auto mb-2"></i>
+                        <div class="font-bold text-somatic-dark text-sm">Mental Fog</div>
+                        <div class="text-xs text-slate-500">Resources diverted to survival.</div>
+                    </li>
+                    <li class="bg-sand-light p-4 rounded-lg text-center">
+                        <i data-lucide="flame" class="w-6 h-6 text-gold mx-auto mb-2"></i>
+                        <div class="font-bold text-somatic-dark text-sm">Digestive Issues</div>
+                        <div class="text-xs text-slate-500">PNS needed for digestion.</div>
+                    </li>
+                </ul>
+                <p>
+                    This is why traditional talk therapy or reading a happy quote can feel useless. They are talking to
+                    the <strong>Mind</strong>, but the alarm is being pulled by the <strong>Body</strong>.
+                </p>
+
+                <h3 class="font-serif text-2xl font-bold text-somatic-dark mt-12 mb-4">The Green Zone vs. The Red Zone
+                </h3>
+                <div class="overflow-x-auto">
+                    <table
+                        class="w-full text-sm text-left rounded-xl overflow-hidden shadow-sm border border-slate-100">
+                        <thead class="bg-somatic-dark text-white font-serif uppercase text-xs tracking-wider">
+                            <tr>
+                                <th class="p-4">Zone</th>
+                                <th class="p-4">Physical State</th>
+                                <th class="p-4">Mental State</th>
+                                <th class="p-4">Goal</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-100 bg-sand-light/30">
+                            <tr class="bg-red-50/50">
+                                <td class="p-4 font-bold text-red-800">The Red Zone</td>
+                                <td class="p-4">Tight chest, shallow breath, tense.</td>
+                                <td class="p-4">Anxious, irritable, hyper-vigilant.</td>
+                                <td class="p-4 font-bold">Survival</td>
+                            </tr>
+                            <tr class="bg-green-50/50">
+                                <td class="p-4 font-bold text-somatic-dark">The Green Zone</td>
+                                <td class="p-4">Deep breath, open posture, calm gut.</td>
+                                <td class="p-4">Peaceful, focused, present.</td>
+                                <td class="p-4 font-bold">Connection</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div
+                    class="mt-12 p-8 bg-somatic-dark text-white rounded-2xl text-center space-y-6 shadow-2xl relative overflow-hidden group">
+                    <div
+                        class="absolute top-0 right-0 w-64 h-64 bg-white/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2 group-hover:bg-white/10 transition-colors">
+                    </div>
+                    <p class="text-lg leading-relaxed relative z-10">
+                        Our entire purpose in this book is to teach you simple, repeatable tools—micro-habits—to
+                        physically move yourself out of the Red Zone and into the Green Zone. We are going to strengthen
+                        the Vagus Nerve so that your brake works reliably when you need it most.
+                    </p>
+                    <p class="text-gold font-serif text-xl italic font-medium relative z-10">
+                        "It’s time to stop diagnosing your anxiety and start treating your nervous system."
+                    </p>
+                    <a href="https://www.amazon.com/dp/B0G4L8YJ8V" target="_blank"
+                        class="inline-flex items-center px-8 py-4 bg-gold text-somatic-dark font-bold rounded-full hover:bg-white transition-all duration-300 shadow-lg hover:shadow-xl hover:-translate-y-1 text-lg relative z-10">
+                        Continue Reading on Amazon
+                        <i data-lucide="arrow-right" class="ml-2 w-5 h-5"></i>
+                    </a>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <footer class="text-center py-8 text-slate-400 text-sm">
+        &copy; 2024 The Somatic Reset.
+    </footer>
+
+    <script>
+        lucide.createIcons();
+
+        // Reading Progress Bar
+        window.onscroll = function () {
+            var winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            var height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            var scrolled = (winScroll / height) * 100;
+            document.getElementById("progress-bar").style.width = scrolled + "%";
+        };
+    </script>
+</body>
+
+</html>

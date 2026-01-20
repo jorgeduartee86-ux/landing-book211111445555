@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Somatic Reset</title>
+    <meta name="description"
+        content="You are not broken, you are dysregulated. Learn how to reset your nervous system and move from surviving to thriving.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        somatic: {
+                            dark: '#1B4D3E',   /* Deep Forest Green */
+                            DEFAULT: '#2A6F58',
+                            light: '#E8F3E8',  /* Minty White */
+                        },
+                        sand: {
+                            light: '#F5F5F0',  /* Bone/Chalk */
+                            DEFAULT: '#E5E5DC',
+                        },
+                        gold: {
+                            DEFAULT: '#D4A373', /* Muted Gold */
+                            hover: '#C29263',
+                        }
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 1s ease-out',
+                        'slide-up': 'slideUp 0.8s ease-out',
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(20px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        }
+                    },
+                    boxShadow: {
+                        'glow': '0 0 20px rgba(212, 163, 115, 0.3)',
+                        'card': '0 10px 30px -5px rgba(27, 77, 62, 0.1)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #F5F5F0;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #D4A373;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #1B4D3E;
+        }
+
+        .text-balance {
+            text-wrap: balance;
+        }
+    </style>
+</head>
+
+<body class="bg-sand-light text-slate-800 antialiased selection:bg-somatic-dark selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-sand-light/90 backdrop-blur-md border-b border-somatic-dark/10 transition-all duration-300"
+        id="navbar">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="font-serif text-2xl font-bold text-somatic-dark tracking-tight">
+                The Somatic Reset
+            </div>
+            <a href="#buy"
+                class="hidden md:inline-flex items-center px-6 py-2.5 bg-somatic-dark text-white rounded-full text-sm font-medium hover:bg-somatic-DEFAULT transition-all duration-300 shadow-lg shadow-somatic-dark/20 hover:shadow-xl hover:-translate-y-0.5 group">
+                Get the Book
+                <i data-lucide="arrow-right" class="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative min-h-screen flex items-center pt-20 overflow-hidden">
+        <!-- Background Decor -->
+        <div class="absolute inset-0 z-0 opacity-10 pointer-events-none">
+            <div
+                class="absolute top-0 right-0 w-[800px] h-[800px] bg-somatic-dark rounded-full blur-3xl -translate-y-1/2 translate-x-1/3">
+            </div>
+            <div
+                class="absolute bottom-0 left-0 w-[600px] h-[600px] bg-gold rounded-full blur-3xl translate-y-1/2 -translate-x-1/3">
+            </div>
+        </div>
+
+        <div class="container max-w-6xl mx-auto px-6 z-10 grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-8 animate-slide-up">
+                <div
+                    class="inline-flex items-center px-3 py-1 rounded-full bg-somatic-light text-somatic-dark text-xs font-semibold uppercase tracking-wider border border-somatic-dark/10">
+                    <span class="w-2 h-2 rounded-full bg-green-500 mr-2 animate-pulse"></span>
+                    #1 Best Seller in Somatic Therapy
+                </div>
+
+                <h1 class="font-serif text-5xl md:text-7xl font-bold text-somatic-dark leading-[1.1] text-balance">
+                    You Are Not Broken,<br>
+                    <span class="text-gold italic">You Are Dysregulated.</span>
+                </h1>
+
+                <p class="text-lg md:text-xl text-slate-600 max-w-lg leading-relaxed text-balance">
+                    Learn to deactivate your body's "Fire Alarm." A scientific approach to healing anxiety, trauma, and
+                    silencing the mental noise that keeps you stuck in survival mode.
+                </p>
+
+                <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                    <a href="#buy"
+                        class="inline-flex justify-center items-center px-8 py-4 bg-somatic-dark text-white rounded-full text-lg font-medium hover:bg-somatic-DEFAULT transition-all duration-300 shadow-xl hover:shadow-somatic-dark/30 hover:-translate-y-1 group">
+                        Start Healing
+                        <i data-lucide="book-open" class="ml-2 w-5 h-5 group-hover:scale-110 transition-transform"></i>
+                    </a>
+                    <a href="chapter1.html"
+                        class="inline-flex justify-center items-center px-8 py-4 bg-transparent border-2 border-somatic-dark text-somatic-dark rounded-full text-lg font-medium hover:bg-somatic-light transition-colors duration-300 hover:shadow-lg">
+                        Read Chapter 1
+                    </a>
+                </div>
+
+                <div class="flex items-center gap-4 pt-4 text-sm text-slate-500">
+                    <div class="flex -space-x-3">
+                        <img src="https://ui-avatars.com/api/?name=Sarah+M&background=1B4D3E&color=fff"
+                            class="w-10 h-10 rounded-full border-2 border-sand-light ring-2 ring-white" alt="Reader">
+                        <img src="https://ui-avatars.com/api/?name=John+D&background=D4A373&color=fff"
+                            class="w-10 h-10 rounded-full border-2 border-sand-light ring-2 ring-white" alt="Reader">
+                        <img src="https://ui-avatars.com/api/?name=Amy+R&background=2A6F58&color=fff"
+                            class="w-10 h-10 rounded-full border-2 border-sand-light ring-2 ring-white" alt="Reader">
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-medium text-somatic-dark">Join 10,000+ Readers</span>
+                        <div class="flex text-gold text-xs tracking-wide">
+                            ★★★★★
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="relative animate-fade-in flex justify-center md:justify-end">
+                <div
+                    class="relative w-72 md:w-96 aspect-[2/3] rotate-3 hover:rotate-0 transition-transform duration-700 ease-out perspective-1000 group">
+                    <div
+                        class="absolute inset-0 bg-somatic-dark top-4 left-4 rounded-r-2xl rounded-l-md shadow-2xl -z-10 group-hover:top-2 group-hover:left-2 transition-all duration-700">
+                    </div>
+                    <!-- Removing name from book cover simulation visually if possible, but keeping image for now -->
+                    <img src="https://i.ibb.co/d4g3FWQ1/portdadelibro.jpg" alt="The Somatic Reset Book Cover"
+                        class="w-full h-full object-cover rounded-r-2xl rounded-l-md shadow-inner border border-white/20">
+                    <!-- 3D Effect Highlight -->
+                    <div
+                        class="absolute inset-y-0 left-0 w-8 bg-gradient-to-r from-black/20 to-transparent pointer-events-none rounded-l-md">
+                    </div>
+                    <!-- Floating Badge -->
+                    <div
+                        class="absolute -bottom-6 -right-6 bg-white p-4 rounded-xl shadow-xl border border-gold/20 flex items-center gap-3 animate-bounce hidden md:flex">
+                        <div class="bg-gold/20 p-2 rounded-full text-gold">
+                            <i data-lucide="shield-check" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs text-slate-500 font-bold uppercase">Scientific Approach</p>
+                            <p class="text-somatic-dark font-bold text-sm">Vagus Nerve Activation</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Pain Points Section -->
+    <section class="py-24 bg-white relative" id="preview">
+        <div class="container max-w-6xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="font-serif text-3xl md:text-5xl font-bold text-somatic-dark mb-6">Does this sound familiar?
+                </h2>
+                <div class="w-24 h-1 bg-gold mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Card 1 -->
+                <div
+                    class="group p-8 bg-sand-light rounded-2xl hover:bg-somatic-dark hover:text-white transition-all duration-300 cursor-default shadow-card hover:shadow-2xl hover:-translate-y-2">
+                    <div
+                        class="w-12 h-12 bg-white rounded-full flex items-center justify-center mb-6 text-somatic-dark shadow-sm group-hover:scale-110 transition-transform duration-300">
+                        <i data-lucide="battery-warning" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold mb-3 md:text-2xl">Wired But Tired</h3>
+                    <p class="text-slate-600 group-hover:text-white/90 leading-relaxed text-sm">
+                        Exhausted all day, yet unable to switch off your brain the moment your head hits the pillow.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div
+                    class="group p-8 bg-sand-light rounded-2xl hover:bg-somatic-dark hover:text-white transition-all duration-300 cursor-default shadow-card hover:shadow-2xl hover:-translate-y-2">
+                    <div
+                        class="w-12 h-12 bg-white rounded-full flex items-center justify-center mb-6 text-somatic-dark shadow-sm group-hover:scale-110 transition-transform duration-300">
+                        <i data-lucide="alert-circle" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold mb-3 md:text-2xl">The Anxiety Loop</h3>
+                    <p class="text-slate-600 group-hover:text-white/90 leading-relaxed text-sm">
+                        Jaw clenched. Shoulders glued to your ears. Snapping at loved ones over small things.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div
+                    class="group p-8 bg-sand-light rounded-2xl hover:bg-somatic-dark hover:text-white transition-all duration-300 cursor-default shadow-card hover:shadow-2xl hover:-translate-y-2">
+                    <div
+                        class="w-12 h-12 bg-white rounded-full flex items-center justify-center mb-6 text-somatic-dark shadow-sm group-hover:scale-110 transition-transform duration-300">
+                        <i data-lucide="brain-circuit" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold mb-3 md:text-2xl">Therapy Resistance</h3>
+                    <p class="text-slate-600 group-hover:text-white/90 leading-relaxed text-sm">
+                        You've tried meditation apps, affirmations, and talk therapy, but the physical symptoms remain
+                        stuck.
+                    </p>
+                </div>
+
+                <!-- Card 4 -->
+                <div
+                    class="group p-8 bg-sand-light rounded-2xl hover:bg-somatic-dark hover:text-white transition-all duration-300 cursor-default shadow-card hover:shadow-2xl hover:-translate-y-2">
+                    <div
+                        class="w-12 h-12 bg-white rounded-full flex items-center justify-center mb-6 text-somatic-dark shadow-sm group-hover:scale-110 transition-transform duration-300">
+                        <i data-lucide="flame" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold mb-3 md:text-2xl">Digestive Issues</h3>
+                    <p class="text-slate-600 group-hover:text-white/90 leading-relaxed text-sm">
+                        Bloating, indigestion, and that constant "gut-wrenching" feeling that logic can't fix.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Book Breakdown Section -->
+    <section class="py-24 bg-somatic-dark text-white relative overflow-hidden">
+        <!-- Abstract Bg -->
+        <div class="absolute inset-0 z-0 opacity-10">
+            <div class="absolute top-10 right-10 w-96 h-96 bg-gold rounded-full blur-[128px]"></div>
+            <div class="absolute bottom-10 left-10 w-96 h-96 bg-white rounded-full blur-[128px]"></div>
+        </div>
+
+        <div class="container max-w-6xl mx-auto px-6 relative z-10">
+            <div class="text-center mb-16">
+                <span class="text-gold font-bold uppercase tracking-widest text-sm mb-4 block">Inside The Book</span>
+                <h2 class="font-serif text-3xl md:text-5xl font-bold mb-6">A Complete Toolkit for Nervous System
+                    Regulation</h2>
+                <p class="text-white/70 max-w-2xl mx-auto text-lg">
+                    This isn't just theory. It's a practical manual containing the exact protocols to shift your biology
+                    from "defense" to "safety."
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Chapter 1 -->
+                <div class="bg-white/5 border border-white/10 rounded-xl p-8 hover:bg-white/10 transition-colors group">
+                    <div class="flex items-center justify-between mb-4">
+                        <span
+                            class="text-gold font-serif text-4xl opacity-50 font-bold group-hover:opacity-100 transition-opacity">01</span>
+                        <div
+                            class="p-2 bg-somatic-dark rounded-lg text-white group-hover:scale-110 transition-transform">
+                            <i data-lucide="zap" class="w-5 h-5"></i>
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">The Hidden Switch</h3>
+                    <p class="text-white/60 text-sm leading-relaxed">
+                        Understanding your body's survival mode (Sympathetic vs Parasympathetic) and why your "brake" is
+                        failing.
+                    </p>
+                </div>
+
+                <!-- Chapter 3 -->
+                <div class="bg-white/5 border border-white/10 rounded-xl p-8 hover:bg-white/10 transition-colors group">
+                    <div class="flex items-center justify-between mb-4">
+                        <span
+                            class="text-gold font-serif text-4xl opacity-50 font-bold group-hover:opacity-100 transition-opacity">03</span>
+                        <div
+                            class="p-2 bg-somatic-dark rounded-lg text-white group-hover:scale-110 transition-transform">
+                            <i data-lucide="wind" class="w-5 h-5"></i>
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Breathwork for Relief</h3>
+                    <p class="text-white/60 text-sm leading-relaxed">
+                        Master the Physiological Sigh, Box Breathing, and the 4-7-8 technique to instantly lower
+                        cortisol.
+                    </p>
+                </div>
+
+                <!-- Chapter 4 -->
+                <div class="bg-white/5 border border-white/10 rounded-xl p-8 hover:bg-white/10 transition-colors group">
+                    <div class="flex items-center justify-between mb-4">
+                        <span
+                            class="text-gold font-serif text-4xl opacity-50 font-bold group-hover:opacity-100 transition-opacity">04</span>
+                        <div
+                            class="p-2 bg-somatic-dark rounded-lg text-white group-hover:scale-110 transition-transform">
+                            <i data-lucide="activity" class="w-5 h-5"></i>
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Shake It Off</h3>
+                    <p class="text-white/60 text-sm leading-relaxed">
+                        Completing the stress cycle using the biological mechanism of neurogenic tremors (trembling) to
+                        release trauma.
+                    </p>
+                </div>
+
+                <!-- Chapter 7 -->
+                <div class="bg-white/5 border border-white/10 rounded-xl p-8 hover:bg-white/10 transition-colors group">
+                    <div class="flex items-center justify-between mb-4">
+                        <span
+                            class="text-gold font-serif text-4xl opacity-50 font-bold group-hover:opacity-100 transition-opacity">07</span>
+                        <div
+                            class="p-2 bg-somatic-dark rounded-lg text-white group-hover:scale-110 transition-transform">
+                            <i data-lucide="moon" class="w-5 h-5"></i>
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Architecture of Sleep</h3>
+                    <p class="text-white/60 text-sm leading-relaxed">
+                        Cleaning the brain with the Glymphatic System and the 10-3-2-1-0 Rule for deep, restorative
+                        rest.
+                    </p>
+                </div>
+
+                <!-- Chapter 16 -->
+                <div class="bg-white/5 border border-white/10 rounded-xl p-8 hover:bg-white/10 transition-colors group">
+                    <div class="flex items-center justify-between mb-4">
+                        <span
+                            class="text-gold font-serif text-4xl opacity-50 font-bold group-hover:opacity-100 transition-opacity">16</span>
+                        <div
+                            class="p-2 bg-somatic-dark rounded-lg text-white group-hover:scale-110 transition-transform">
+                            <i data-lucide="shield" class="w-5 h-5"></i>
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Grounding & Earthing</h3>
+                    <p class="text-white/60 text-sm leading-relaxed">
+                        The "electric nutrition" your nervous system is starving for. Reducing inflammation through
+                        connection.
+                    </p>
+                </div>
+
+                <!-- Chapter 17 -->
+                <div class="bg-white/5 border border-white/10 rounded-xl p-8 hover:bg-white/10 transition-colors group">
+                    <div class="flex items-center justify-between mb-4">
+                        <span
+                            class="text-gold font-serif text-4xl opacity-50 font-bold group-hover:opacity-100 transition-opacity">17</span>
+                        <div
+                            class="p-2 bg-somatic-dark rounded-lg text-white group-hover:scale-110 transition-transform">
+                            <i data-lucide="brain" class="w-5 h-5"></i>
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Play & Neuroplasticity</h3>
+                    <p class="text-white/60 text-sm leading-relaxed">
+                        Rewiring the anxious brain through "useless" fun and BDNF (brain-fertilizer) production.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Somatic? / Engaging Science Section -->
+    <section class="py-24 bg-white relative overflow-hidden">
+        <div
+            class="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-somatic-dark/10 to-transparent">
+        </div>
+
+        <div class="container max-w-6xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div class="relative order-2 md:order-1">
+                    <div class="absolute inset-0 bg-gold rounded-full blur-[100px] opacity-20"></div>
+                    <img src="https://images.unsplash.com/photo-1518241353330-0f7941c2d9b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                        alt="Peaceful Nature"
+                        class="relative z-10 rounded-2xl shadow-2xl hover:scale-[1.02] transition-all duration-700 object-cover h-[500px] w-full border border-slate-100">
+                    <div
+                        class="absolute -bottom-6 -right-6 bg-white p-6 rounded-xl shadow-xl border border-gold/20 z-20 hidden md:block">
+                        <p class="font-serif text-4xl font-bold text-gold mb-1">80%</p>
+                        <p class="text-sm text-slate-500 font-medium uppercase tracking-wider">Of Vagus Nerve
+                            fibers<br>send signals UP to the brain</p>
+                    </div>
+                </div>
+
+                <div class="order-1 md:order-2">
+                    <span class="text-gold font-bold uppercase tracking-widest text-sm mb-4 block">The Science</span>
+                    <h2 class="font-serif text-3xl md:text-5xl font-bold text-somatic-dark mb-6">Why "Just Relax" Never
+                        Works</h2>
+                    <p class="text-lg text-slate-600 mb-6 leading-relaxed">
+                        Anxiety isn't a thought problem—it's a biological state. When your nervous system is stuck in
+                        "Fight or Flight," your logic centers shut down. Trying to "think positive" is like trying to
+                        put out a forest fire with a post-it note.
+                    </p>
+                    <p class="text-lg text-slate-600 mb-8 leading-relaxed">
+                        <strong>The Somatic Reset</strong> works differently. By targeting the body specifically, we
+                        send safety signals directly to the brainstem, bypassing the anxious mind entirely.
+                    </p>
+
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <i data-lucide="check-circle-2" class="w-6 h-6 text-somatic-DEFAULT mr-3 mt-1 shrink-0"></i>
+                            <div>
+                                <h4 class="font-bold text-somatic-dark">Instant Physiological Shift</h4>
+                                <p class="text-slate-500 text-sm">Techniques that lower heart rate in under 60 seconds.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i data-lucide="check-circle-2" class="w-6 h-6 text-somatic-DEFAULT mr-3 mt-1 shrink-0"></i>
+                            <div>
+                                <h4 class="font-bold text-somatic-dark">No "Processing" Required</h4>
+                                <p class="text-slate-500 text-sm">Heal trauma without having to retell or relive the
+                                    story.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i data-lucide="check-circle-2" class="w-6 h-6 text-somatic-DEFAULT mr-3 mt-1 shrink-0"></i>
+                            <div>
+                                <h4 class="font-bold text-somatic-dark">Sustainable Calm</h4>
+                                <p class="text-slate-500 text-sm">Build a nervous system that naturally returns to
+                                    baseline.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-24 bg-sand-light relative overflow-hidden">
+        <!-- Decor -->
+        <div
+            class="absolute top-0 right-0 text-somatic-dark/5 pointer-events-none transform translate-x-1/2 -translate-y-1/2">
+            <svg width="400" height="400" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                    d="M14.017 21L14.017 18C14.017 16.8954 13.1216 16 12.0171 16H9.01714C7.91257 16 7.01714 15.1046 7.01714 14V11C7.01714 9.89543 7.91257 9 9.01714 9H11.0171C12.1217 9 13.0171 8.10457 13.0171 7V5C13.0171 3.89543 12.1217 3 11.0171 3H7.01714C4.80801 3 3.01714 4.79086 3.01714 7V14C3.01714 16.2091 4.80801 18 7.01714 18H9.01714V21H14.017ZM21.0171 21L21.0171 18C21.0171 16.8954 20.1217 16 19.0171 16H16.0171C14.9126 16 14.0171 15.1046 14.0171 14V11C14.0171 9.89543 14.9126 9 16.0171 9H18.0171C19.1217 9 20.0171 8.10457 20.0171 7V5C20.0171 3.89543 19.1217 3 18.0171 3H14.0171C11.808 3 10.0171 4.79086 10.0171 7V14C10.0171 16.2091 11.808 18 14.0171 18H16.0171V21H21.0171Z" />
+            </svg>
+        </div>
+
+        <div class="container max-w-6xl mx-auto px-6 relative z-10">
+            <h2 class="font-serif text-3xl md:text-5xl font-bold text-center text-somatic-dark mb-16">
+                What Readers Are Saying
+            </h2>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- User 1 -->
+                <div
+                    class="bg-white p-8 rounded-2xl shadow-card border border-slate-100 hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex text-gold mb-4">★★★★★</div>
+                    <p class="text-slate-600 mb-6 italic leadng-relaxed">"I've read dozens of books on anxiety. This is
+                        the first one that actually explained WHY I felt this way and gave me tools that worked
+                        instantly."</p>
+                    <div class="flex items-center mt-auto">
+                        <div
+                            class="w-10 h-10 bg-slate-200 rounded-full flex items-center justify-center font-bold text-slate-500 text-xs">
+                            SM</div>
+                        <div class="ml-3">
+                            <p class="font-bold text-somatic-dark">Sarah M.</p>
+                            <p class="text-xs text-slate-400">Verified Reader</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- User 2 -->
+                <div
+                    class="bg-white p-8 rounded-2xl shadow-card border border-slate-100 transform md:-translate-y-4 hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex text-gold mb-4">★★★★★</div>
+                    <p class="text-slate-600 mb-6 italic leading-relaxed">"A masterpiece of somatic psychology. Breaks
+                        down complex neurobiology into actionable steps. My patients are already seeing results."</p>
+                    <div class="flex items-center mt-auto">
+                        <div
+                            class="w-10 h-10 bg-slate-200 rounded-full flex items-center justify-center font-bold text-slate-500 text-xs">
+                            JC</div>
+                        <div class="ml-3">
+                            <p class="font-bold text-somatic-dark">Dr. James Chen</p>
+                            <p class="text-xs text-slate-400">Clinical Psychologist</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- User 3 -->
+                <div
+                    class="bg-white p-8 rounded-2xl shadow-card border border-slate-100 hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex text-gold mb-4">★★★★★</div>
+                    <p class="text-slate-600 mb-6 italic leading-relaxed">"The 'Wired but Tired' chapter changed my
+                        life. I finally sleep through the night after 10 years of insomnia. It just works."</p>
+                    <div class="flex items-center mt-auto">
+                        <div
+                            class="w-10 h-10 bg-slate-200 rounded-full flex items-center justify-center font-bold text-slate-500 text-xs">
+                            ER</div>
+                        <div class="ml-3">
+                            <p class="font-bold text-somatic-dark">Elena R.</p>
+                            <p class="text-xs text-slate-400">Entrepreneur</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sticky CTA / Footer -->
+    <footer class="bg-somatic-dark text-white py-16 border-t border-white/10" id="buy">
+        <div class="container max-w-6xl mx-auto px-6">
+            <div
+                class="bg-white/5 rounded-3xl p-8 backdrop-blur-sm border border-white/10 flex flex-col md:flex-row justify-between items-center gap-8 shadow-2xl">
+                <div class="text-center md:text-left">
+                    <div class="font-serif text-3xl font-bold mb-2">Start Your Reset Today</div>
+                    <p class="text-white/60">Instant access to digital edition. 100% Money-back guarantee.</p>
+                </div>
+
+                <div class="flex flex-col items-center gap-4 w-full md:w-auto">
+                    <a href="https://www.amazon.com/dp/B0G4L8YJ8V" target="_blank"
+                        class="w-full md:w-auto inline-flex justify-center items-center px-8 py-4 bg-gold text-somatic-dark font-bold rounded-full hover:bg-white transition-all duration-300 shadow-lg hover:shadow-xl hover:-translate-y-1 text-lg group">
+                        Buy on Amazon
+                        <i data-lucide="shopping-cart"
+                            class="ml-2 w-5 h-5 group-hover:scale-110 transition-transform"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="flex justify-between items-center pt-12 text-xs text-white/30 mt-8 border-t border-white/10">
+                <p>&copy; 2024 The Somatic Reset. All rights reserved.</p>
+                <div class="flex gap-4">
+                    <a href="#" class="hover:text-gold transition-colors">Privacy</a>
+                    <a href="#" class="hover:text-gold transition-colors">Terms</a>
+                </div>
+            </div>
+
+            <!-- Medical Disclaimer -->
+            <div class="mt-8 pt-8 border-t border-white/5 text-center px-4">
+                <p class="text-[10px] text-white/20 leading-relaxed uppercase tracking-wider max-w-3xl mx-auto">
+                    Disclaimer: This book is for informational and educational purposes only. It does not constitute
+                    medical or psychological advice. It is not a substitute for professional diagnosis or treatment. If
+                    you are experiencing a medical emergency or severe mental health crisis, please consult a qualified
+                    healthcare professional immediately. The author and publisher are not responsible for any adverse
+                    effects resulting from the use or reliance on any information contained herein.
+                </p>
+            </div>
+        </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
